@@ -94,7 +94,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/modern-skyscrapers-japan-business-district_23-2148836784.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/modern-skyscrapers-japan-business-district_23-2148836784.jpg?_wi=1"
       imageAlt="Professional roofer inspecting a home roof during sunset"
       mediaAnimation="slide-up"
       avatars={[
@@ -240,7 +240,7 @@ export default function LandingPage() {
           tag: "Homeowner",
           avatarSrc: "http://img.b2bpic.net/free-photo/pretty-attractive-young-mixed-race-model-with-large-afro-wearing-navy-jacket-her-naked-body-shorts_633478-1216.jpg",
           avatarAlt: "Jerry Trump",
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-skyscrapers-japan-business-district_23-2148836784.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-skyscrapers-japan-business-district_23-2148836784.jpg?_wi=2",
           imageAlt: "male professional portrait happy",
         },
         {
